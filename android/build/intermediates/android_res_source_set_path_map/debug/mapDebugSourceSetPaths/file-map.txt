@@ -1,0 +1,9 @@
+com.tfort.indieboost.indie-boost-react-native-pngs-0 L:\Flutter Projects\test\IndieBoostTest\node_modules\indie-boost-react-native\android\build\generated\res\pngs\debug
+com.tfort.indieboost.indie-boost-react-native-updated_navigation_xml-1 L:\Flutter Projects\test\IndieBoostTest\node_modules\indie-boost-react-native\android\build\generated\updated_navigation_xml\debug
+com.tfort.indieboost.indie-boost-react-native-mergeDebugResources-2 L:\Flutter Projects\test\IndieBoostTest\node_modules\indie-boost-react-native\android\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.tfort.indieboost.indie-boost-react-native-mergeDebugResources-3 L:\Flutter Projects\test\IndieBoostTest\node_modules\indie-boost-react-native\android\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.tfort.indieboost.indie-boost-react-native-debug-4 L:\Flutter Projects\test\IndieBoostTest\node_modules\indie-boost-react-native\android\build\intermediates\merged_res\debug\mergeDebugResources
+com.tfort.indieboost.indie-boost-react-native-debug-5 L:\Flutter Projects\test\IndieBoostTest\node_modules\indie-boost-react-native\android\build\intermediates\packaged_res\debug\packageDebugResources
+com.tfort.indieboost.indie-boost-react-native-debug-6 L:\Flutter Projects\test\IndieBoostTest\node_modules\indie-boost-react-native\android\src\debug\res
+com.tfort.indieboost.indie-boost-react-native-main-7 L:\Flutter Projects\test\IndieBoostTest\node_modules\indie-boost-react-native\android\src\main\res
+gradleHome-0 C:\Users\Ajay\.gradle

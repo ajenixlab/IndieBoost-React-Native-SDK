@@ -1,0 +1,28 @@
+{
+  "name": "indie-boost-react-native",
+  "version": "0.2.1",
+  "description": "TforT Indie Boost SDK for React Native Android applications",
+  "main": "src/index.tsx",
+  "types": "src/index.tsx",
+  "react-native": "src/index.tsx",
+  "files": [
+    "src",
+    "android",
+    "react-native.config.js",
+    "README.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "license": "UNLICENSED",
+  "peerDependencies": {
+    "react": ">=17",
+    "react-native": ">=0.70"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "typescript": "^5.6.3"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  }
+}
